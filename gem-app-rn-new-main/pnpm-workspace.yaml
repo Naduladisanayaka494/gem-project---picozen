@@ -1,0 +1,4 @@
+ignoredBuiltDependencies:
+  - '@clerk/shared'
+  - browser-tabs-lock
+  - core-js

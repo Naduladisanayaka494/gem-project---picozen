@@ -1,0 +1,2 @@
+# only report errors
+npm run lint -- --quiet

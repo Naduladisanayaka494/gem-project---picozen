@@ -1,0 +1,87 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "gem-app-rest-api",
+	"main": "src/main.ts",
+	"compatibility_date": "2025-09-19",
+	"compatibility_flags": [
+		"nodejs_als"
+	],
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"IS_DEV": false,
+		"SENTRY_RELEASE": "this-is-set-by-sentry-on-build",
+		"TYPESENSE_HOST_URL":  "https://typesense-dev.gemxe.com"
+	},
+	"secrets_store_secrets": [
+		{
+			"store_id": "46fa2076e9b14dfcaab1595168965009",
+			"secret_name": "CLERK_PUBLISHABLE_KEY",
+			"binding": "SECRET_CLERK_PUBLISHABLE_KEY"
+		},
+		{
+			"store_id": "46fa2076e9b14dfcaab1595168965009",
+			"secret_name": "CLERK_SECRET_KEY",
+			"binding": "SECRET_CLERK_SECRET_KEY"
+		},
+		{
+			"store_id": "46fa2076e9b14dfcaab1595168965009",
+			"secret_name": "CLERK_WEBHOOK_SIGNING_KEY",
+			"binding": "SECRET_CLERK_WEBHOOK_SIGNING_KEY"
+		},
+		{
+			"store_id": "46fa2076e9b14dfcaab1595168965009",
+			"secret_name": "TYPESENSE_API_KEY",
+			"binding": "SECRET_TYPESENSE_API_KEY"
+		}
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "gemxe-db",
+			"database_id": "c0c15e9b-db57-40fb-8a8a-ff8cf98ecb78"
+		}
+	],
+	"workflows": [
+		// ----------- CLERK EVENT WORKFLOWS -----------
+		{
+			"name": "clerk-user-created-workflow",
+			"binding": "WORKFLOWS_CLERK_USER_CREATED",
+			"class_name": "ClerkUserCreatedWorkflow"
+		},
+		{
+			"name": "clerk-user-updated-workflow",
+			"binding": "WORKFLOWS_CLERK_USER_UPDATED",
+			"class_name": "ClerkUserUpdatedWorkflow"
+		},
+		{
+			"name": "clerk-user-deleted-workflow",
+			"binding": "WORKFLOWS_CLERK_USER_DELETED",
+			"class_name": "ClerkUserDeletedWorkflow"
+		},
+		// ----------- TYPESENSE SYNC WORKFLOWS -----------
+		{
+			"name": "typesense-store-sync-workflow",
+			"binding": "WORKFLOWS_STORE_SYNC_WORKFLOW",
+			"class_name": "StoreSyncWorkflow"
+		},
+		{
+			"name": "typesense-gem-advert-sync-workflow",
+			"binding": "WORKFLOWS_GEM_ADVERT_SYNC_WORKFLOW",
+			"class_name": "GemAdvertSyncWorkflow"
+		},
+		{
+			"name": "typesense-jewellery-advert-sync-workflow",
+			"binding": "WORKFLOWS_JEWELLERY_ADVERT_SYNC_WORKFLOW",
+			"class_name": "JewelleryAdvertSyncWorkflow"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "R2_FILES",
+			"bucket_name": "gem-app-files"
+		}
+	]
+}

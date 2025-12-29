@@ -1,0 +1,780 @@
+enum AdvertFilePurpose {
+  ADVERT_CERTIFICATION
+  ADVERT_THUMBNAIL
+}
+
+enum AdvertSaleState {
+  ON_SALE
+  SOLD
+}
+
+enum AdvertisementType {
+  SELL
+  WANTED
+}
+
+enum ApprovalState {
+  APPROVED
+  PENDING
+  REJECTED
+}
+
+enum GemCertification {
+  AGS
+  CGL
+  DBIOD
+  GCAL
+  GHI
+  GIA
+  GIL
+  GSI
+  HRD
+  IGI
+  NGTC
+  NONE
+  OTHERS
+  PGS
+  RAP
+}
+
+enum GemClarity {
+  FLAWLESS
+  I1
+  I2
+  I3
+  INTERNALLY_FLAWLESS
+  SI1
+  SI2
+  VS1
+  VS2
+  VVS1
+  VVS2
+}
+
+enum GemColor {
+  BLACK
+  BLUE
+  BROWN
+  CHAMELEON
+  CHAMPAGNE
+  COGNAC
+  GRAY
+  GREEN
+  GREEN_GRAY
+  ORANGE
+  ORANGE_BROWN
+  OTHER
+  PINK
+  PINK_PURPLE
+  PURPLE
+  PURPLE_PINK
+  RED
+  VIOLET
+  WHITE
+  YELLOW
+  YELLOW_BROWN
+  YELLOW_GREY
+}
+
+enum GemColorIntensity {
+  FAINT
+  FANCY
+  FANCY_DARK
+  FANCY_DEEP
+  FANCY_INTENSE
+  FANCY_LIGHT
+  FANCY_VIVID
+  LIGHT
+  OTHER
+  VERY_LIGHT
+}
+
+enum GemColorOvertone {
+  BLACK
+  BLUE
+  BLUISH
+  BROWN
+  BROWNISH
+  CHAMELEON
+  CHAMPAGNE
+  COGNAC
+  GRAY
+  GRAYISH
+  GREEN
+  GREENISH
+  NONE
+  ORANGE
+  ORANGISH
+  OTHER
+  PINK
+  PINKISH
+  PURPLE
+  PURPLISH
+  RED
+  REDDISH
+  VIOLET
+  VIOLETISH
+  WHITE
+  YELLOW
+  YELLOWISH
+}
+
+enum GemCut {
+  EXCELLENT
+  FAIR
+  GOOD
+  IDEAL
+  POOR
+  VERY_GOOD
+}
+
+enum GemFlourescence {
+  FAINT_SLIGHT
+  MEDIUM
+  NONE
+  STRONG
+  VERY_SLIGHT
+  VERY_STRONG
+}
+
+enum GemForm {
+  BEADS
+  CABOCHON
+  FACETED
+  ROUGH
+}
+
+enum GemOrigin {
+  OTHER
+  SRI_LANKA
+}
+
+enum GemPolish {
+  EXCELLENT
+  FAIR
+  GOOD
+  IDEAL
+  POOR
+  VERY_GOOD
+}
+
+enum GemQuality {
+  EYE_CLEAN
+  INCLUDED
+  LOUPE_CLEAN
+}
+
+enum GemShape {
+  ASSCHER
+  BAGUETTE
+  CUSHION_BRILLIANT
+  CUSHION_MODIFIED
+  EMERALD
+  EUROPEAN_CUT
+  FLANDERS
+  HEART
+  KITE
+  MARQUISE
+  MIX_CUT
+  OLD_MINER
+  OTHER
+  OVAL
+  PEAR
+  PRINCESS
+  RADIANT
+  ROUND
+  SQUARE_EMERALD
+  STAR
+  TRILLIANT
+}
+
+enum GemSubGemType {
+  AGATE
+  ALEXANDRITE
+  AMBER
+  AMETHYST
+  AQUAMARINE
+  AVENTURINE
+  BLOODSTONE
+  CARNELIAN
+  CHALCEDONY
+  CHRYSANTHEMUM_STONE
+  CHRYSOBERYL
+  CHRYSOCOLLA
+  CITRINE
+  DANBURITE
+  EPIDOTE
+  FLUORITE
+  GARNET_ALMANDINE
+  GARNET_SPESSARTINE
+  GARNET_TSAVORITE
+  HEMATITE
+  IOLITE
+  JADE_JADEITE
+  JADE_NEPHRITE
+  JASPER
+  KUNZITE
+  KYANITE
+  LABRADORITE
+  LAPIS_LAZULI
+  MALACHITE
+  MOONSTONE
+  MORGANITE
+  OBSIDIAN
+  ONYX
+  OPAL
+  PERIDOT
+  PREHNITE
+  QUARTZ_CLEAR
+  QUARTZ_ROSE
+  QUARTZ_SMOKY
+  RHODOCHROSITE
+  RHODOLITE
+  SERPENTINE
+  SPINEL
+  SUNSTONE
+  TANZANITE
+  TIGER_EYE
+  TOPAZ_BLUE
+  TOPAZ_IMPERIAL
+  TOURMALINE_INDICOLITE
+  TOURMALINE_PARAIBA
+  TOURMALINE_RUBELLITE
+  TURQUOISE
+  ZIRCON
+  ZOISITE
+  ZOISITE_RUBY_IN_ZOISITE
+}
+
+enum GemSymmetry {
+  EXCELLENT
+  FAIR
+  GOOD
+  IDEAL
+  POOR
+  VERY_GOOD
+}
+
+enum GemType {
+  DIAMOND
+  EMERALD
+  RUBY
+  SAPPHIRE
+}
+
+enum JewelleryCategory {
+  BRACELETS
+  BROOCHES
+  EARRINGS
+  NECKLACES
+  PENDANTS
+  RINGS
+}
+
+enum JewelleryGemStoneCaratWeight {
+  BETWEEN_1_AND_2
+  BETWEEN_2_AND_3
+  BETWEEN_3_AND_5
+  BETWEEN_POINT_5_AND_1
+  LESS_THAN_POINT_5
+  MORE_THAN_5
+}
+
+enum JewelleryGemStoneClarity {
+  FL
+  I1
+  I2
+  I3
+  IF
+  SI1
+  SI2
+  VS1
+  VS2
+  VVS1
+  VVS2
+}
+
+enum JewelleryGemStoneCut {
+  ASSCHER
+  CUSHION
+  EMERALD
+  HEART
+  MARQUISE
+  OVAL
+  PEAR
+  PRINCESS
+  RADIANT
+  ROUND
+}
+
+enum JewelleryGemStoneType {
+  AMETHYSTS
+  AQUAMARINES
+  DIAMONDS
+  EMERALDS
+  GARNETS
+  OPALS
+  OTHER_GEMSTONES
+  PEARLS
+  RUBIES
+  SAPPHIRES
+  TOPAZ
+}
+
+enum JewelleryMaterial {
+  FINE_SILVER
+  GOLD_14K
+  GOLD_18K
+  GOLD_22K
+  GOLD_24K
+  PLATINUM
+  STERLING_SILVER
+}
+
+enum JewelleryOccasion {
+  ANNIVERSARY
+  ENGAGEMENT
+  WEDDING
+}
+
+enum JewellerySize {
+  BRACELET_SIZE_CM
+  BRACELET_SIZE_IN
+  EARRING_LENGTH_CM
+  EARRING_LENGTH_IN
+  NECKLACE_LENGTH_CM
+  NECKLACE_LENGTH_IN
+  RING_SIZE
+}
+
+type Mutation {
+  acceptGemBid(advertId: String!, bidId: String!): gem_advert_bidding_thread
+  acceptGemOfferCounter(bidId: String!): gem_advert_bidding_thread
+  acceptJewelleryBid(advertId: String!, bidId: String!): jewellery_advert_bidding_thread
+  acceptJewelleryOfferCounter(bidId: String!): jewellery_advert_bidding_thread
+  addGemAdvertFile(advertId: String!, fileExt: String!, key: String!, purpose: AdvertFilePurpose!): gem_advert_file
+  addGemPostFile(fileExt: String!, key: String!, postId: String!, purpose: PostFilePurpose!): gem_post_file
+  addJewelleryAdvertFile(advertId: String!, fileExt: String!, key: String!, purpose: AdvertFilePurpose!): jewellery_advert_file
+  addJewelleryPostFile(fileExt: String!, key: String!, postId: String!, purpose: PostFilePurpose!): jewellery_post_file
+  addStoreFile(fileExt: String!, key: String!, purpose: StoreFilePurpose!, storeId: String!): store_file
+  addUser(email: String!, name: String!): user
+  addUserFile(fileExt: String!, key: String!, purpose: UserFilePurpose!): user_file
+  approveGemAdvert(advertId: String!): gem_advert
+  approveGemPost(postId: String!): gem_post
+  approveJewelleryAdvert(advertId: String!): jewellery_advert
+  approveJewelleryPost(postId: String!): jewellery_post
+  archiveGemAdvert(advertId: String!): gem_advert
+  archiveGemPost(postId: String!): gem_post
+  archiveJewelleryAdvert(advertId: String!): jewellery_advert
+  archiveJewelleryPost(postId: String!): jewellery_post
+  becomeASeller: user
+  cancelBiddingForGem(threadId: String!): gem_advert_bidding_thread
+  cancelBiddingForJewellery(threadId: String!): jewellery_advert_bidding_thread
+  closeBiddingForGem(advertId: String!): [gem_advert_bidding_thread!]
+  closeBiddingForJewellery(advertId: String!): [jewellery_advert_bidding_thread!]
+  counterGemOffer(advertId: String!, bidId: String!, counter: Float!, counterMessage: String): gem_advert_bid
+  counterJewelleryOffer(advertId: String!, bidId: String!, counter: Float!, counterMessage: String): jewellery_advert_bid
+  createGemAdvert(advertisementType: AdvertisementType!, bankTransfer: Boolean! = false, caratWeight: String!, cardPayment: Boolean! = false, cashOnDelivery: Boolean! = false, certification: GemCertification!, clarity: GemClarity!, color: GemColor!, colorIntensity: GemColorIntensity!, colorOvertone: GemColorOvertone!, cut: GemCut!, description: String!, fluorescence: GemFlourescence!, form: GemForm!, location: String!, maxPrice: Float!, minPrice: Float! = 0, origin: String!, polish: GemPolish!, pricingType: PricingType!, quality: GemQuality!, shape: GemShape!, stock: Int!, storeId: String!, subType: GemSubGemType!, symmetry: GemSymmetry!, title: String!, treatment: String!, type: GemType!): gem_advert
+  createGemPost(content: String!, title: String!): gem_post
+  createJewelleryAdvert(advertisementType: AdvertisementType!, bankTransfer: Boolean! = true, cardPayment: Boolean! = true, cashOnDelivery: Boolean! = true, category: JewelleryCategory!, description: String!, gemStoneClarity: GemClarity!, gemStoneCut: GemCut!, gemStoneType: GemType!, gemStoneWeight: String!, location: String!, material: JewelleryMaterial!, maxPrice: Float!, minPrice: Float! = 0, occasion: JewelleryOccasion!, pricingType: PricingType!, size: JewellerySize!, stock: Int! = 0, storeId: String!, title: String!): jewellery_advert
+  createJewelleryPost(content: String!, title: String!): jewellery_post
+  createReport(entityType: ReportEntityType!, itemId: String!, reason: String!): report
+  createSellerReview(content: String!, rating: Int!, sellerId: String!, title: String!): seller_review
+  createStore(country: String!, description: String, phone: String!, title: String!): store
+  createStoreRating(content: String!, rating: Int!, storeId: String!, title: String!): store_rating
+  deleteGemAdvert(advertId: String!): gem_advert
+  deleteGemAdvertFile(key: String!): gem_advert_file
+  deleteGemPost(postId: String!): gem_post
+  deleteGemPostFile(key: String!): gem_post_file
+  deleteJewelleryAdvert(advertId: String!): jewellery_advert
+  deleteJewelleryAdvertFile(key: String!): jewellery_advert_file
+  deleteJewelleryPost(postId: String!): jewellery_post
+  deleteJewelleryPostFile(key: String!): jewellery_post_file
+  deleteReport(reportId: Int!): report
+  deleteSellerReview(reviewId: String!): seller_review
+  deleteStore(storeId: String!): store
+  deleteStoreFile(key: String!): store_file
+  deleteStoreRating(ratingId: String!): store_rating
+  deleteUserFile(key: String!): user_file
+  followStore(storeId: String!): following_store
+  getGemAdvertBiddingToken(advertId: String!): String
+  getJewelleryAdvertBiddingToken(advertId: String!): String
+  likeGemPost(postId: String!): Int
+  likeJewelleryPost(postId: String!): Int
+  publishGemAdvert(advertId: String!): gem_advert
+  publishGemPost(postId: String!): gem_post
+  publishJewelleryAdvert(advertId: String!): jewellery_advert
+  publishJewelleryPost(postId: String!): jewellery_post
+  rejectGemAdvert(advertId: String!): gem_advert
+  rejectGemPost(postId: String!): gem_post
+  rejectJewelleryAdvert(advertId: String!): jewellery_advert
+  rejectJewelleryPost(postId: String!): jewellery_post
+  sendOfferForGem(message: String!, offer: Float!, token: String!): gem_advert_bid
+  sendOfferForJewellery(message: String!, offer: Float!, token: String!): jewellery_advert_bid
+  unarchiveGemAdvert(advertId: String!): gem_advert
+  unarchiveGemPost(postId: String!): gem_post
+  unarchiveJewelleryAdvert(advertId: String!): jewellery_advert
+  unarchiveJewelleryPost(postId: String!): jewellery_post
+  unfollowStore(sellerId: String!): following_store
+  unlikeGemPost(postId: String!): Int
+  unlikeJewelleryPost(postId: String!): Int
+  unpublishGemAdvert(advertId: String!): gem_advert
+  unpublishGemPost(postId: String!): gem_post
+  unpublishJewelleryAdvert(advertId: String!): jewellery_advert
+  unpublishJewelleryPost(postId: String!): jewellery_post
+  updateGemAdvert(advertId: String!, caratWeight: String!, certification: GemCertification!, clarity: GemClarity, color: GemColor, cut: GemCut, description: String, origin: String!, price: Float, quality: GemQuality, shape: GemShape!, title: String, treatment: String!, type: GemType): gem_advert
+  updateGemAdvertFile(fileExt: String!, newKey: String!, oldKey: String!, purpose: AdvertFilePurpose!): gem_advert_file
+  updateGemPost(content: String, postId: String!, title: String): gem_post
+  updateGemPostFile(fileExt: String!, newKey: String!, oldKey: String!, purpose: PostFilePurpose!): gem_post_file
+  updateJewelleryAdvert(advertId: String!, category: JewelleryCategory, description: String, gemStoneClarity: JewelleryGemStoneClarity, gemStoneCut: JewelleryGemStoneCut, gemStoneType: JewelleryGemStoneType, gemStoneWeight: JewelleryGemStoneCaratWeight, material: JewelleryMaterial, occasion: JewelleryOccasion, price: Float, size: JewellerySize, title: String): jewellery_advert
+  updateJewelleryAdvertFile(fileExt: String!, newKey: String!, oldKey: String!, purpose: AdvertFilePurpose!): jewellery_advert_file
+  updateJewelleryPost(content: String, postId: String!, title: String): jewellery_post
+  updateJewelleryPostFile(fileExt: String!, newKey: String!, oldKey: String!, purpose: PostFilePurpose!): jewellery_post_file
+  updateReportState(reportId: Int!, state: ReportState!): report
+  updateSellerReview(content: String, rating: Int, reviewId: String!, title: String): seller_review
+  updateStoreDescription(description: String!, storeId: String!): store
+  updateStoreFile(fileExt: String!, newKey: String!, oldKey: String!, purpose: StoreFilePurpose!): store_file
+  updateStoreLocation(country: String!, storeId: String!): store
+  updateStorePhoneNumber(phone: String!, storeId: String!): store
+  updateStoreRating(content: String, rating: Int, ratingId: String!, title: String): store_rating
+  updateStoreTitle(storeId: String!, title: String!): store
+  updateUserEmail(email: String!): user
+  updateUserFile(fileExt: String!, newKey: String!, oldKey: String!, purpose: UserFilePurpose!): user_file
+  updateUserName(name: String!): user
+}
+
+enum PostFilePurpose {
+  POST_IMAGE
+}
+
+enum PriceTag {
+  DISABLED
+  FIXED
+  RANGE
+}
+
+enum PricingType {
+  FIXED
+  NEGOTIOABLE
+  ON_CALL
+}
+
+type Query {
+  gemAdvert(advertId: String!): gem_advert
+  gemAdvertFile(advertId: String!, purpose: AdvertFilePurpose!): [gem_advert_file!]
+  gemPost(postId: String!): gem_post
+  gemPostFile(postId: String!, purpose: PostFilePurpose!): gem_post_file
+  getAllGemOffersForSeller(storeId: String!): [gem_advert_bid!]
+  getAllJewelleryOffersForSeller(storeId: String!): [jewellery_advert_bid!]
+  getFollowers: [user!]
+  getFollowingStores: [store!]
+  getGemBidDetails(bidId: String!): gem_advert_bid
+  getHomeFeedGemAdvertRecommendations: [gem_advert!]
+  getHomeFeedGemPostRecommendations: [gem_post!]
+  getHomeFeedJewelleryAdvertRecommendations: [jewellery_advert!]
+  getHomeFeedJewelleryPostRecommendations: [jewellery_post!]
+  getJewelleryBidDetails(bidId: String!): jewellery_advert_bid
+  getStoreFile(purpose: StoreFilePurpose!, storeId: String!): store_file
+  getUserGemAdvertRecommendations: [gem_advert!]
+  getUserGemPostRecommendations: [gem_post!]
+  getUserJewelleryAdvertRecommendations: [jewellery_advert!]
+  getUserJewelleryPostRecommendations: [jewellery_post!]
+  jewelleryAdvert(advertId: String!): jewellery_advert
+  jewelleryAdvertFile(advertId: String!, purpose: AdvertFilePurpose!): [jewellery_advert_file!]
+  jewelleryPost(postId: String!): jewellery_post
+  jewelleryPostFile(postId: String!, purpose: PostFilePurpose!): jewellery_post_file
+  me: user
+  ping: String
+  searchGemAdverts(approvalState: ApprovalState, bankTransfer: Boolean, caratWeight: String, cardPayment: Boolean, cashOnDelivery: Boolean, certification: GemCertification, clarity: GemClarity, color: GemColor, cut: GemCut, maxPrice: Float, minPrice: Float, origin: String, published: Boolean, quality: GemQuality, shape: GemShape, treatment: String, type: GemType): [gem_advert!]
+  searchJewelleryAdverts(approvalState: ApprovalState = APPROVED, category: JewelleryCategory, gemStoneClarity: GemClarity, gemStoneCut: GemCut, gemStoneType: GemType, gemStoneWeight: String, material: JewelleryMaterial, maxPrice: Float, minPrice: Float, occasion: JewelleryOccasion, published: Boolean = true, size: JewellerySize): [jewellery_advert!]
+  searchReports(id: Int, itemId: String, state: ReportState, userId: String): [report!]
+  searchStores(title: String): [store!]
+  sellerGemPosts(sellerId: String!): [gem_post!]
+  sellerJewelleryPosts(sellerId: String!): [jewellery_post!]
+  sellerReview(reviewId: String!): seller_review
+  sellerReviews(rating: Int, sellerId: String!): [seller_review!]
+  store(storeId: String!): store
+  storeGemAdverts(storeId: String!): [gem_advert!]
+  storeJewelleryAdverts(storeId: String!): [jewellery_advert!]
+  storeRatingDetails(ratingId: String!): store_rating
+  storeRatings(rating: Int, storeId: String!): [store_rating!]
+  user(userId: String!): user
+  userFile(purpose: UserFilePurpose!, userId: String!): user_file
+  users: [user!]
+}
+
+enum ReportEntityType {
+  GEM_AD
+  GEM_POST
+  JEWELLERY_AD
+  JEWELLERY_POST
+}
+
+enum ReportState {
+  PENDING
+  REJECTED
+  RESOLVED
+}
+
+enum SaleState {
+  ACCEPTED
+  CANCELED
+  CLOSED
+  ON_GOING
+}
+
+enum StoreFilePurpose {
+  BANNER
+  LOGO
+}
+
+enum UserFilePurpose {
+  USER_PROFILE_PICTURE
+}
+
+enum UserRole {
+  ADMIN
+  GUEST
+  SELLER
+  USER
+}
+
+type feed_item {
+  id: String
+}
+
+type following_store {
+  follower: user
+  store: store
+}
+
+type gem_advert {
+  advertisementType: String
+  approvalState: String
+  archived: Boolean
+  bankTransfer: Boolean
+  caratWeight: String
+  cardPayment: Boolean
+  cashOnDelivery: Boolean
+  certification: String
+  certificationImages: [gem_advert_file!]
+  clarity: String
+  color: String
+  colorIntensity: String
+  colorOvertone: String
+  cut: String
+  description: String
+  fluorescence: String
+  form: String
+  id: ID
+  location: String
+  maxPrice: Float
+  minPrice: Float
+  offers(userId: String): [gem_advert_bid!]
+  origin: String
+  polish: String
+  pricingType: String
+  published: Boolean
+  quality: String
+  shape: String
+  stock: Int
+  storeId: ID
+  subType: String
+  symmetry: String
+  thumbnails: [gem_advert_file!]
+  title: String
+  treatment: String
+  type: String
+}
+
+type gem_advert_bid {
+  counter: Float
+  counterMessage: String
+  id: ID
+  offer: Float
+  offerMessage: String
+  threadId: ID
+  timestamp: Int
+}
+
+type gem_advert_bidding_thread {
+  advert: gem_advert
+  bidder: user
+  id: ID
+  state: String
+}
+
+type gem_advert_file {
+  fileExt: String
+  key: ID
+  ownerId: ID
+  purpose: String
+}
+
+type gem_post {
+  approvalState: String
+  archived: Boolean
+  authorId: ID
+  content: String
+  id: String
+  images: [gem_post_file!]
+  isLiked: Boolean
+  likes: Int
+  published: Boolean
+  title: String
+}
+
+type gem_post_file {
+  fileExt: String
+  key: String
+  ownerId: ID
+  postId: ID
+  purpose: String
+}
+
+type jewellery_advert {
+  advertisementType: String
+  approvalState: String
+  archived: Boolean
+  bankTransfer: Boolean
+  cardPayment: Boolean
+  cashOnDelivery: Boolean
+  category: String
+  certificationImages: [jewellery_advert_file!]
+  description: String
+  gemStoneClarity: String
+  gemStoneCut: String
+  gemStoneType: String
+  gemStoneWeight: String
+  id: ID
+  location: String
+  material: String
+  maxPrice: Float
+  minPrice: Float
+  occasion: String
+  offers(userId: String): [jewellery_advert_bid!]
+  pricingType: String
+  published: Boolean
+  size: String
+  stock: Int
+  storeId: ID
+  thumbnails: [jewellery_advert_file!]
+  title: String
+}
+
+type jewellery_advert_bid {
+  counter: Float
+  counterMessage: String
+  id: ID
+  offer: Float
+  offerMessage: String
+  timestamp: Int
+  token: String
+}
+
+type jewellery_advert_bidding_thread {
+  advert: jewellery_advert
+  bidder: user
+  id: ID
+  state: String
+}
+
+type jewellery_advert_file {
+  advertId: String
+  fileExt: String
+  key: ID
+  ownerId: String
+  purpose: String
+}
+
+type jewellery_post {
+  approvalState: String
+  archived: Boolean
+  authorID: ID
+  content: String
+  id: String
+  images: [jewellery_post_file!]
+  isLiked: Boolean
+  likes: Int
+  published: Boolean
+  title: String
+}
+
+type jewellery_post_file {
+  fileExt: String
+  key: String
+  ownerId: ID
+  postId: ID
+  purpose: String
+}
+
+type report {
+  entityType: String
+  id: ID
+  itemId: ID
+  reason: String
+  state: String
+  timestamp: Int
+  user: user
+}
+
+type seller_review {
+  author: user
+  content: String
+  id: ID
+  rating: Int
+  seller: user
+  title: String
+}
+
+type store {
+  country: String
+  description: String
+  gemAdverts(page: Int! = 1, withOffers: Boolean! = false): [gem_advert!]
+  gemOffers: [gem_advert_bid!]
+  id: ID
+  images: [store_file!]
+  isFollowing: Boolean
+  jewelleryAdverts(page: Int! = 1, withOffers: Boolean! = false): [jewellery_advert!]
+  jewelleryOffers: [jewellery_advert_bid!]
+  ownerId: ID
+  phone: String
+  title: String
+}
+
+type store_file {
+  fileExt: String
+  key: ID
+  ownerId: String
+  purpose: String
+  storeId: String
+}
+
+type store_rating {
+  author: user
+  content: String
+  id: ID
+  rating: Int
+  store: store
+  title: String
+}
+
+type user {
+  email: String
+  gemPosts(page: Int = 1): [gem_post!]
+  hasStore: Boolean
+  id: ID
+  jewelleryPosts(page: Int = 1): [jewellery_post!]
+  name: String
+  profilePicture: String
+  role: String
+  sentGemOffers(advertId: String, bidState: SaleState = ON_GOING): [gem_advert_bid!]
+  store: store
+}
+
+type user_file {
+  fileExt: String
+  key: ID
+  purpose: String
+  userId: String
+}

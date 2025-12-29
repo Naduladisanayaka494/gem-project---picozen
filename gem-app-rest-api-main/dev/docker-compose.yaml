@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+    cloudflared:
+        image: cloudflare/cloudflared:latest
+        container_name: cloudflared
+        restart: unless-stopped
+        environment:
+            - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN}   # put this in your .env file
+        command: tunnel --no-autoupdate run
+    typesense:
+        image: typesense/typesense:26.0
+        container_name: typesense
+        restart: unless-stopped
+        ports:
+            - '8108:8108'
+        volumes:
+            - typesense-data:/data
+        environment:
+            - TYPESENSE_DATA_DIR=/data
+            - TYPESENSE_API_KEY=xyz
+            - TYPESENSE_ENABLE_CORS=true
+        command:
+            '--data-dir /data --api-key=xyz --listen-port 8108 --enable-cors'
+        healthcheck:
+            test: ['CMD', 'curl', '-f', 'http://typesense:8108/health']
+            interval: 30s
+            timeout: 10s
+            retries: 3
+            start_period: 10s
+    typesense-dashboard:
+        image: ghcr.io/bfritscher/typesense-dashboard:latest
+        container_name: typesense-dashboard
+        restart: unless-stopped
+        ports:
+            - '3001:80'
+        environment:
+            - TYPESENSE_HOST=typesense
+            - TYPESENSE_PORT=8108
+            - TYPESENSE_PROTOCOL=http
+            - TYPESENSE_API_KEY=xyz
+        depends_on:
+            - typesense
+        configs:
+            -   source: dashboard_config
+                target: /srv/config.json
+volumes:
+    typesense-data:
+        driver: local
+configs:
+    dashboard_config:
+        content: |
+            {
+                "apiKey": "xyz",
+                "node": {
+                    "host": "typesense",
+                    "port": "8108",
+                    "protocol": "http",
+                    "path": "",
+                    "tls": false
+                },
+                "ui": {
+                    "hideProjectInfo": false
+                },
+            }

@@ -1,0 +1,48 @@
+{
+    "name": "gem-app-web-dashboard",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint",
+        "prepare": "husky",
+        "open-next-build": "opennextjs-cloudflare build",
+        "preview": "opennextjs-cloudflare preview",
+        "deploy": "opennextjs-cloudflare deploy",
+        "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+    },
+    "dependencies": {
+        "@clerk/nextjs": "^6.31.6",
+        "@opennextjs/cloudflare": "^1.6.5",
+        "@radix-ui/react-icons": "^1.3.2",
+        "@radix-ui/react-slot": "^1.2.3",
+        "@radix-ui/themes": "^3.2.1",
+        "@tanstack/react-query": "^5.85.5",
+        "class-variance-authority": "^0.7.1",
+        "clsx": "^2.1.1",
+        "lucide-react": "^0.542.0",
+        "next": "15.5.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-icons": "^5.5.0",
+        "tailwind-merge": "^3.3.1",
+        "tailwind-scrollbar": "^4.0.2"
+    },
+    "devDependencies": {
+        "@eslint/eslintrc": "^3",
+        "@tailwindcss/postcss": "^4",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^9",
+        "eslint-config-next": "15.5.2",
+        "eslint-plugin-unicorn": "^60.0.0",
+        "husky": "^9.1.7",
+        "tailwindcss": "^4",
+        "tw-animate-css": "^1.3.7",
+        "typescript": "^5",
+        "wrangler": "^4.33.1"
+    }
+}

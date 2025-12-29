@@ -1,0 +1,38 @@
+{
+  "name": "sdk-test-rig",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsup && node dist/index.mjs",
+    "admin": "tsup && node dist/admin.mjs",
+    "seed": "tsup && node dist/seed.mjs",
+    "super": "tsup && node dist/super-admin.mjs",
+    "gensdk": "openapi-typescript http://localhost:8787/dev/openapi -o ./src/api-schema.d.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "devDependencies": {
+    "@hey-api/openapi-ts": "^0.84.2",
+    "@types/google-images": "^2.1.4",
+    "@types/node": "^24.5.2",
+    "@types/underscore": "^1.13.0",
+    "abaca-cli": "^0.18.2",
+    "openapi-typescript": "^7.9.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@clerk/backend": "^2.15.0",
+    "@faker-js/faker": "^10.0.0",
+    "axios": "^1.12.2",
+    "commander": "^14.0.1",
+    "dotenv": "^17.2.2",
+    "google-image-fetcher": "^1.0.5",
+    "google-images": "^2.1.0",
+    "openapi-fetch": "^0.14.0",
+    "underscore": "^1.13.7"
+  }
+}
